@@ -34,4 +34,4 @@ After done install Jekyll and dependencies, run Jekyll on your localhost by issu
 ```
 $ bundle exec jekyll serve
 ```
-The sig-fstm.github.io website are now running on your localhost. Open your browser and go to https://127.0.0.1:4000
+The sig-fstm.github.io website are now running on your localhost. Open your browser and go to http://127.0.0.1:4000
